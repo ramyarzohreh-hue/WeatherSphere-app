@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather App</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Weather App</h1>
+
+    <!-- THEME TOGGLE -->
+    <button id="themeToggle">🌙 Dark Mode</button>
+<div class="app-header">
+
+  <h1>WeatherSphere</h1>
+
+  <p>
+    Real-time weather forecasts anywhere
+  </p>
+<div class="hero-card">
+
+  <div
+    class="hero-temp"
+    id="heroTemp"
+  >
+    --
+  </div>
+
+  <div
+    class="hero-city"
+    id="heroCity"
+  >
+    Search a city
+  </div>
+
+  <div
+    class="hero-condition"
+    id="heroCondition"
+  >
+    Weather Forecast
+  </div>
+
+</div>
+</div>
+    <!-- INPUT -->
+ <div class="search-box">
+
+  <input
+    type="text"
+    id="cityInput"
+    placeholder="Search city..."
+  >
+
+  <button id="searchBtn">
+    🔍
+  </button>
+
+  <div id="suggestions"></div>
+
+</div>
+<button id="locationBtn">
+  📍 My Location
+</button>
+    <!-- RESULT -->
+    <div id="weatherResult">
+
+  <div class="empty-state">
+
+    <div class="empty-icon">
+      🌤️
+    </div>
+
+    <div class="empty-title">
+      Weather App
+    </div>
+
+    <div class="empty-text">
+      Search for a city to view weather information
+    </div>
+
+  </div>
+
+</div>
+<div id="favoritesSection"></div>
+
+<div id="recentSection"></div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
